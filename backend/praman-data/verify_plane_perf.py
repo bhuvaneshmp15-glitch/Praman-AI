@@ -5,8 +5,8 @@ across all datasets in DuckDB to confirm sub-50ms execution.
 import sys
 from pathlib import Path
 
-# Add praman-api/src to path
-src_dir = Path(__file__).resolve().parent.parent / "praman-api" / "src"
+# Add backend/src to path
+src_dir = Path(__file__).resolve().parent.parent / "src"
 sys.path.insert(0, str(src_dir))
 
 from praman_api.engine.duckdb_plane import DuckDBPlane
