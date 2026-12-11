@@ -3,6 +3,7 @@
 > **The reconciliation layer for Indian SME finance.**  
 > *AI reads and explains. Deterministic code decides.*
 
+[![Live App](https://img.shields.io/badge/Live_App-praman--ai.netlify.app-10B981?style=flat&logo=netlify&logoColor=white)](https://praman-ai.netlify.app)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-3776AB.svg?style=flat&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![DuckDB](https://img.shields.io/badge/DuckDB-1.1.0-FFF000.svg?style=flat&logo=duckdb&logoColor=black)](https://duckdb.org)
@@ -13,7 +14,7 @@
 
 [How it works](#-how-it-works) · [The DuckDB Data Plane](#-the-duckdb--indic-udf-data-plane) · [Guardrails](#-guardrails--defensive-execution) · [Sources & Adapters](#-sources--live-adapters) · [Architecture](#-architecture) · [Quick start](#-quick-start) · [Quality](#-quality--verification)
 
-[▶ Watch the <5 min Demo Video](YOUR_DEMO_LINK)
+**[🚀 Try the Live App: https://praman-ai.netlify.app](https://praman-ai.netlify.app)** · **[⚡ Open Live Workspace](https://praman-ai.netlify.app/workspace)** · [▶ Watch the <5 min Demo Video](YOUR_DEMO_LINK)
 
 ---
 
